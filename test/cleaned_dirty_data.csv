@@ -1,0 +1,11 @@
+name,age,salary,department,join_date,active
+john doe,25,50000.0,engineering,2023/01/15,True
+Jane Smith,30,50000.0,HR,15-02-2022,True
+bob johnson,22,45000.0,engineering,2022-13-01,False
+Alice Brown,28,70000.0,Marketing,March 5 2021,True
+Chris Evans,35,1200000.0,Engineering,2021-07-25,True
+john doe,25,50000.0,engineering,2023/01/15,True
+Michael Lee,29,,Finance,2020-11-11,False
+Sara Khan,28,52000.0,engineering,2021/05/20,True
+David Kim,1000,60000.0,Sales,not_a_date,False
+john doe,27,48000.0,HR,2022-08-08,True

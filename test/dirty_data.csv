@@ -1,0 +1,11 @@
+name,age,salary,department,join_date,active
+  john doe ,25,50000,engineering,2023/01/15,yes
+Jane Smith,30,,HR,15-02-2022,TRUE
+bob johnson,22,45000,engineering,2022-13-01,false
+Alice Brown,,70000,Marketing,March 5 2021,Yes
+Chris Evans,35,1200000,Engineering,2021-07-25,1
+john doe ,25,50000,engineering,2023/01/15,yes
+Michael Lee,29,abc,Finance,2020-11-11,no
+Sara Khan,28,52000,,2021/05/20,True
+David Kim,1000,60000,Sales,not_a_date,false
+,27,48000,HR,2022-08-08,yes
